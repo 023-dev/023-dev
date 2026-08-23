@@ -3,7 +3,7 @@
 소프트웨어 엔지니어 공희상입니다! <br>
 실없는 개발수다를 좋아합니다. 
 
---- 
+---
 ### Open source contributions
 - **[spring-projects/spring-security](https://github.com/spring-projects/spring-security)**
   + Fix compile warnings for spring-security-config [#18596](https://github.com/spring-projects/spring-security/pull/18596)
@@ -23,12 +23,12 @@
 
 ### Experience
 
--  [Book Driven Developers](https://github.com/Book-Driven-Developers)
-    - [HTTP Perfect Guide](https://github.com/Book-Driven-Developers/26-HTTP-Perfect-Guide)
-    - [Operating System Concepts](https://github.com/Book-Driven-Developers/26-OperatingSystemConcepts)
-    - [Effective Java](https://github.com/effective-java-3e-study/effective-java)
--  [YAPP](https://github.com/YAPP-Github)
-    - 28th server developer
--  [JECT](https://github.com/JECT-Study)
-    - JECT makers back-end developer
-
+- [Book Driven Developers](https://github.com/Book-Driven-Developers)
+  - [HTTP Perfect Guide](https://github.com/Book-Driven-Developers/26-HTTP-Perfect-Guide)
+  - [Operating System Concepts](https://github.com/Book-Driven-Developers/26-OperatingSystemConcepts)
+  - [Effective Java](https://github.com/effective-java-3e-study/effective-java)
+- [YAPP](https://github.com/YAPP-Github)
+  - 28th server developer
+  - 29th server developer leader
+- [JECT](https://github.com/JECT-Study)
+  - JECT makers back-end developer
