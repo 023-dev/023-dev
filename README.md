@@ -30,6 +30,6 @@
   - [Effective Java](https://github.com/effective-java-3e-study/effective-java)
 - [YAPP](https://github.com/YAPP-Github)
   - 28th server developer
-  - 29th server developer part leader
+  - 29th server leader
 - [JECT](https://github.com/JECT-Study)
   - JECT makers back-end developer
