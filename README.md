@@ -30,6 +30,7 @@
   - [Effective Java](https://github.com/effective-java-3e-study/effective-java)
 - [YAPP](https://github.com/YAPP-Github)
   - 28th server developer
+    - [Looky & 장보고](https://www.yapp.co.kr/project/28th/looky-jangbogo)
   - 29th server leader
 - [JECT](https://github.com/JECT-Study)
   - JECT makers back-end developer
