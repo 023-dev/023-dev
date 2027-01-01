@@ -3,6 +3,9 @@
 소프트웨어 엔지니어 공희상입니다! <br>
 실없는 개발수다를 좋아합니다. 
 
+저의 블로그도 많은 관심 주시면 감사하겠습니다!
+https://023-dev.github.io/
+
 ---
 ### Open source contributions
 - **[spring-projects/spring-security](https://github.com/spring-projects/spring-security)**
