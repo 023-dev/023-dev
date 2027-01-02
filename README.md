@@ -14,7 +14,8 @@
 
 <img src="./assets/yapp-plus.png" width="18" height="18" align="center" alt=""> **[YAPP+](https://apps.apple.com/kr/app/yapp/id6830536097)** 서버 개발자 (2027.01 ~ 현재)<br>
 <img src="https://avatars.githubusercontent.com/u/101037471?s=64&v=4" width="18" height="18" align="center" alt=""> **[YAPP](https://github.com/YAPP-Github)** 29기 서버 리더 (2026.08 ~ 현재)<br>
-<img src="https://avatars.githubusercontent.com/u/101037471?s=64&v=4" width="18" height="18" align="center" alt=""> **[YAPP](https://github.com/YAPP-Github)** 28기 서버 개발자, <img src="./assets/looky.png" width="18" height="18" align="center" alt=""> [Looky](https://www.yapp.co.kr/project/28th/looky-jangbogo) & <a href="https://www.yapp.co.kr/project/28th/looky-jangbogo"><img src="./assets/jangbogo.png" height="18" align="center" alt="장보고"></a> (2026.05 ~ 2026.08)<br>
+<img src="https://avatars.githubusercontent.com/u/101037471?s=64&v=4" width="18" height="18" align="center" alt=""> **[YAPP](https://github.com/YAPP-Github)** 28기 서버 개발자, <img src="./assets/looky.png" height="26" align="center" alt=""> [Looky](https://www.yapp.co.kr/project/28th/looky-jangbogo) & <a href="https://www.yapp.co.kr/project/28th/looky-jangbogo"><img src="./assets/jangbogo.png" height="22" align="center" alt="장보고"></a> (2026.05 ~ 2026.08)<br>
+<img src="./assets/opensource-contributors.png" height="18" align="center" alt=""> **[오픈소스 기여모임](https://medium.com/opensource-contributors)** 10기 오픈소스 기여자 (2026.01 ~ 2026.02)<br>
 <img src="https://avatars.githubusercontent.com/u/155141962?s=64&v=4" width="18" height="18" align="center" alt=""> **[JECT](https://github.com/JECT-Study)** 메이커스 백엔드 개발자 (2025.09 ~ 현재)<br>
 &emsp;&ensp;└ [홈페이지](https://ject.kr): 젝트 소개, 모집 공고, 지원 서비스, 메일링<br>
 &emsp;&ensp;└ 어드민: 백오피스, 메일링, 지원자·활동 관리<br>
