@@ -20,7 +20,7 @@
 &emsp;&ensp;• <img src="./assets/looky.png" height="26" align="center" alt=""> [Looky](https://looky.my): 친구들이 보는 나의 모습<br>
 &emsp;&ensp;• <a href="https://marketgo.kro.kr"><img src="./assets/jangbogo.png" height="22" align="center" alt="장보고"></a>: 우리 동네 야채 가격을 한눈에<br>
 <img src="./assets/opensource-contributors.png" height="18" align="center" alt=""> **[오픈소스 기여모임](https://medium.com/opensource-contributors)** 10기 오픈소스 기여자 (2026.01 ~ 2026.02)<br>
-<img src="https://avatars.githubusercontent.com/u/155141962?s=64&v=4" width="18" height="18" align="center" alt=""> **[JECT](https://github.com/JECT-Study)** 메이커스 백엔드 개발자 (2025.09 ~ 현재)<br>
+<img src="https://avatars.githubusercontent.com/u/155141962?s=64&v=4" width="18" height="18" align="center" alt=""> **[JECT](https://github.com/JECT-Study)** 메이커스 백엔드 개발자 (2025.09 ~ 2026.09)<br>
 &emsp;&ensp;• [홈페이지](https://ject.kr): 젝트 소개, 모집 공고, 지원 서비스, 메일링<br>
 &emsp;&ensp;• 어드민: 백오피스, 메일링, 지원자·활동 관리<br>
 <img src="./assets/unretired.png" width="18" align="center" alt=""> **[Un:Retired](https://github.com/Un-Retired)** 창업 프로젝트 백엔드 개발자 (2025.02 ~ 2025.11)
